@@ -124,7 +124,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -182,3 +181,4 @@ temp_requirements.txt
 /model/vocos-mel-24khz
 app/config-user.json5
 model/f5-tts/voice_15s.json5
+node_modules
